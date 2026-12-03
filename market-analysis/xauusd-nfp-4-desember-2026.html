@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XAUUSD Buletin Cuaca Payroll — NFP 4 Desember 2026 (PRA-RILIS) — EdukasiTrader</title>
+<meta name="description" content="Catatan riset sebelum rilis NFP November: forecast 90K, 16 data makro, sebaran skenario, klaim reaksi-awal, dan klaim 4 jam 67,2% Bearish dengan Confidence 4/10. Data panas, tetapi emas sudah naik $351 dari low 25 Nov, jadi dua arah tetap mungkin.">
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+:root{
+  --p-ground:#0a1822;
+  --p-panel:#10283a;
+  --p-panel-2:#0d2130;
+  --p-line:#21465c;
+  --p-ink:#e1edf2;
+  --p-muted:#8ba7b5;
+  --p-gold:#f3b640;
+  --p-down:#ff6b4a;
+  --p-up:#4fd1c5;
+  --p-flat:#9db2bd;
+  --p-disp:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;
+  --p-body:"Barlow","Helvetica Neue",Arial,sans-serif;
+  --p-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+.bw-wrap{max-width:980px;margin-inline:auto;padding:20px 18px 56px;position:relative;background:var(--p-ground);color:var(--p-ink);font-family:var(--p-body);font-size:16px;line-height:1.5;box-sizing:border-box;border-radius:10px}.bw-wrap *{box-sizing:border-box}
+.bw-wrap a{color:var(--p-gold)}
+.bw-mono{font-family:var(--p-mono);font-variant-numeric:tabular-nums}
+.bw-tag{font-family:var(--p-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--p-muted)}
+
+/* ---------- header ---------- */
+.bw-metar{
+  font-family:var(--p-mono);font-size:12px;letter-spacing:.04em;color:var(--p-gold);
+  border-block:1px solid var(--p-line);padding-block:8px;display:flex;flex-wrap:wrap;gap:4px 18px;
+}
+.bw-metar span b{color:var(--p-ink);font-weight:500}
+.bw-mast{position:relative;padding-block:30px 8px;overflow:hidden}
+.bw-mast svg.bw-iso{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.bw-mast > *:not(svg){position:relative;z-index:1}
+.bw-wrap h1{
+  font-family:var(--p-disp);font-weight:900;text-transform:uppercase;
+  font-size:clamp(46px,12vw,112px);line-height:.88;letter-spacing:.005em;
+  text-wrap:balance;
+}
+.bw-wrap h1 em{font-style:normal;color:var(--p-gold)}
+.bw-sub{font-family:var(--p-mono);font-size:13px;color:var(--p-muted);margin-top:14px;letter-spacing:.04em}
+.bw-lede{max-width:62ch;margin-top:18px;font-size:18px;color:var(--p-ink)}
+.bw-lede strong{color:var(--p-gold);font-weight:600}
+
+.bw-timeline{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin-top:26px;
+  border:1px solid var(--p-line);background:var(--p-panel-2);
+}
+.bw-timeline div{padding:10px 14px;border-left:1px solid var(--p-line)}
+.bw-timeline div:first-child{border-left:0}
+.bw-timeline .bw-t{font-family:var(--p-mono);font-size:20px;color:var(--p-gold);font-weight:700}
+.bw-timeline .bw-d{font-size:13px;color:var(--p-muted)}
+
+/* ---------- sections ---------- */
+.bw-wrap section{margin-top:46px}
+.bw-sec-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:16px;border-bottom:1px solid var(--p-line);padding-bottom:8px}
+.bw-wrap h2{font-family:var(--p-disp);font-weight:800;text-transform:uppercase;font-size:30px;letter-spacing:.02em;line-height:1}
+.bw-note{font-size:14px;color:var(--p-muted);max-width:70ch}
+.bw-note strong{color:var(--p-ink);font-weight:600}
+
+/* ---------- main forecast ---------- */
+.bw-forecast{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:stretch}
+@media (max-width:760px){.bw-forecast{grid-template-columns:1fr}}
+.bw-big{background:var(--p-panel);border:1px solid var(--p-line);padding:22px}
+.bw-big .bw-pct{font-family:var(--p-disp);font-weight:900;font-size:clamp(76px,18vw,150px);line-height:.85;color:var(--p-down)}
+.bw-big .bw-pct small{font-size:.38em;margin-left:4px}
+.bw-big .bw-cap{font-family:var(--p-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--p-muted);margin-bottom:10px}
+.bw-split{display:flex;height:14px;margin-top:20px;border:1px solid var(--p-line)}
+.bw-split i{display:block;height:100%}
+.bw-split .bw-a{background:var(--p-down);width:67.2%}
+.bw-split .bw-b{background:var(--p-up);width:32.8%}
+.bw-split-lab{display:flex;justify-content:space-between;font-family:var(--p-mono);font-size:12px;margin-top:6px;color:var(--p-muted)}
+.bw-split-lab b{color:var(--p-ink);font-weight:500}
+.bw-warn{background:var(--p-panel-2);border:1px solid var(--p-line);border-left:4px solid var(--p-gold);padding:18px 20px}
+.bw-warn h3{font-family:var(--p-disp);font-size:22px;text-transform:uppercase;letter-spacing:.03em;margin-bottom:6px;color:var(--p-gold)}
+.bw-warn p{font-size:15px}
+.bw-warn p + p{margin-top:8px}
+.bw-conf{display:flex;align-items:baseline;gap:10px;margin-top:12px}
+.bw-conf .bw-n{font-family:var(--p-disp);font-weight:900;font-size:54px;line-height:1;color:var(--p-ink)}
+.bw-conf .bw-l{font-size:13px;color:var(--p-muted)}
+
+/* ---------- scenarios (histogram) ---------- */
+.bw-bins{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:end}
+.bw-bin{display:flex;flex-direction:column;justify-content:flex-end;min-width:0}
+.bw-bin .bw-p{font-family:var(--p-disp);font-weight:800;font-size:30px;line-height:1}
+.bw-bin .bw-bar{margin-top:6px;border:1px solid var(--p-line)}
+.bw-bin .bw-rng{font-family:var(--p-mono);font-size:12px;margin-top:8px;color:var(--p-ink)}
+.bw-bin .bw-nm{font-size:13px;color:var(--p-muted);line-height:1.3}
+.bw-bin .bw-mv{font-family:var(--p-mono);font-size:11px;color:var(--p-muted);margin-top:4px}
+.bw-bin.bw-dn .bw-bar{background:var(--p-down)} .bw-bin.bw-dn .bw-p{color:var(--p-down)}
+.bw-bin.bw-fl .bw-bar{background:var(--p-flat)} .bw-bin.bw-fl .bw-p{color:var(--p-flat)}
+.bw-bin.bw-up .bw-bar{background:var(--p-up)} .bw-bin.bw-up .bw-p{color:var(--p-up)}
+.bw-axis{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:16px;font-family:var(--p-mono);font-size:12px;color:var(--p-muted)}
+.bw-axis b{color:var(--p-ink);font-weight:500}
+@media (max-width:560px){
+  .bw-bins{gap:6px}
+  .bw-bin .bw-p{font-size:22px}
+  .bw-bin .bw-rng{font-size:10px}
+  .bw-bin .bw-nm,.bw-bin .bw-mv{font-size:10.5px}
+}
+
+/* ---------- claims ---------- */
+.bw-claims{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.bw-claim{background:var(--p-panel);border:1px solid var(--p-line);padding:16px 18px}
+.bw-claim h3{font-family:var(--p-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--p-gold);font-weight:500;margin-bottom:10px}
+.bw-claim ul{list-style:none}
+.bw-claim li{display:flex;justify-content:space-between;gap:12px;padding-block:6px;border-top:1px solid var(--p-line);font-size:15px}
+.bw-claim li:first-child{border-top:0}
+.bw-claim li b{font-family:var(--p-mono);font-weight:500;white-space:nowrap}
+.bw-claim li span:last-child{text-align:right}
+.bw-dn-t{color:var(--p-down)} .bw-up-t{color:var(--p-up)} .bw-fl-t{color:var(--p-flat)}
+.bw-claim p{font-size:13px;color:var(--p-muted);margin-top:10px}
+
+/* ---------- 16 stations ---------- */
+.bw-stations{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1px;background:var(--p-line);border:1px solid var(--p-line)}
+.bw-st{background:var(--p-panel);padding:10px 14px;display:grid;grid-template-columns:26px 1fr auto;gap:2px 10px;align-items:start}
+.bw-st .bw-k{font-family:var(--p-mono);font-size:12px;color:var(--p-muted);padding-top:3px}
+.bw-st .bw-n{font-weight:600;font-size:15px}
+.bw-st .bw-v{grid-column:2 / 3;font-family:var(--p-mono);font-size:12px;color:var(--p-muted);line-height:1.45}
+.bw-st .bw-v b{color:var(--p-ink);font-weight:500}
+.bw-chip{font-family:var(--p-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;padding:3px 7px;border:1px solid currentColor;white-space:nowrap;align-self:start}
+.bw-chip.bw-b{color:var(--p-down)} .bw-chip.bw-m{color:var(--p-gold)} .bw-chip.bw-n{color:var(--p-flat)}
+.bw-tally{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:14px;font-family:var(--p-mono);font-size:13px}
+.bw-tally span b{font-size:22px;font-family:var(--p-disp);font-weight:800;margin-right:6px}
+.bw-extra{margin-top:12px;font-size:14px;color:var(--p-muted)}
+.bw-extra b{color:var(--p-ink);font-weight:600}
+
+/* ---------- engine ---------- */
+.bw-engine{display:grid;gap:10px}
+.bw-pillar{display:grid;grid-template-columns:150px 1fr 62px;gap:12px;align-items:center}
+.bw-pillar .bw-nm{font-size:14px}
+.bw-pillar .bw-nm small{display:block;font-family:var(--p-mono);font-size:11px;color:var(--p-muted)}
+.bw-track{position:relative;height:18px;background:var(--p-panel-2);border:1px solid var(--p-line)}
+.bw-track::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--p-muted)}
+.bw-track i{position:absolute;top:0;bottom:0;left:0}
+.bw-track i.bw-low{background:var(--p-down)}
+.bw-track i.bw-high{background:var(--p-up)}
+.bw-pillar .bw-sc{font-family:var(--p-mono);font-size:14px;text-align:right}
+@media (max-width:560px){.bw-pillar{grid-template-columns:104px 1fr 48px;gap:8px}.bw-pillar .bw-nm{font-size:13px}}
+.bw-engine-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
+.bw-es{background:var(--p-panel-2);border:1px solid var(--p-line);padding:12px 14px}
+.bw-es .bw-l{font-family:var(--p-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--p-muted)}
+.bw-es .bw-x{font-family:var(--p-disp);font-weight:800;font-size:34px;line-height:1.1}
+.bw-es .bw-y{font-size:13px;color:var(--p-muted)}
+
+/* ---------- levels + plan ---------- */
+.bw-lp{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:24px}
+@media (max-width:760px){.bw-lp{grid-template-columns:1fr}}
+.bw-ladder{background:var(--p-panel);border:1px solid var(--p-line)}
+.bw-rung{display:flex;justify-content:space-between;gap:12px;padding:8px 14px;border-top:1px solid var(--p-line);font-family:var(--p-mono);font-size:14px}
+.bw-rung:first-child{border-top:0}
+.bw-rung span:last-child{color:var(--p-muted);font-size:12px;text-align:right}
+.bw-rung.bw-res b{color:var(--p-down);font-weight:500}
+.bw-rung.bw-sup b{color:var(--p-up);font-weight:500}
+.bw-rung.bw-now{background:var(--p-gold);color:#1b1304}
+.bw-rung.bw-now span:last-child{color:#3a2a08}
+.bw-plans{display:grid;gap:12px}
+.bw-plan{background:var(--p-panel);border:1px solid var(--p-line);padding:14px 16px}
+.bw-plan h3{font-family:var(--p-disp);font-size:22px;text-transform:uppercase;letter-spacing:.03em;display:flex;gap:10px;align-items:baseline}
+.bw-plan h3 span{font-family:var(--p-mono);font-size:11px;letter-spacing:.1em;padding:2px 7px;border:1px solid currentColor}
+.bw-plan.bw-s h3 span{color:var(--p-down)} .bw-plan.bw-bu h3 span{color:var(--p-up)}
+.bw-plan p{font-size:14px;margin-top:6px}
+.bw-plan p .bw-mono{font-size:13px}
+.bw-plan .bw-m{font-size:13px;color:var(--p-muted)}
+
+/* ---------- unverified ---------- */
+.bw-unv{background:var(--p-panel-2);border:1px dashed var(--p-line);padding:16px 20px}
+.bw-unv ol{padding-left:20px;font-size:14px;color:var(--p-ink)}
+.bw-unv li{margin-top:4px}
+.bw-unv li:first-child{margin-top:0}
+.bw-foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--p-line);font-size:13px;color:var(--p-muted)}
+.bw-foot p + p{margin-top:8px}
+.bw-foot .bw-nfa{color:var(--p-ink)}
+@media (prefers-reduced-motion:no-preference){
+  .bw-big .bw-pct{animation:rise .7s ease-out both}
+  @keyframes rise{from{transform:translateY(10px);opacity:.2}to{transform:none;opacity:1}}
+}
+.bw-wrap :focus-visible{outline:2px solid var(--p-gold);outline-offset:2px}
+
+  .compliance-notice{
+    max-width:880px;
+    margin:0 auto 20px;
+    padding:16px 20px;
+    background:var(--bg-alt);
+    border:1px solid var(--accent-dim);
+    border-left:4px solid var(--accent);
+    border-radius:8px;
+    color:var(--text-dim);
+    font-size:0.88rem;
+    line-height:1.6;
+  }
+  .compliance-notice strong{color:var(--text);}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="../index.html" class="logo">Edukasi<span>Trader</span></a>
+    <nav class="main-nav">
+      <a href="../index.html">Beranda</a>
+      <a href="../about.html">Tentang</a>
+      <a href="../contact.html">Kontak</a>
+      <a href="../privacy.html">Privasi</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap" style="max-width: 960px;">
+
+    <div class="compliance-notice">
+      <strong>Bukan ajakan bertransaksi.</strong> Konten di bawah ini adalah catatan analisis pasar pribadi yang kami bagikan sebagai referensi publik — berisi opini terhadap data makro dan level teknikal saat disusun, bukan sinyal trading resmi, rekomendasi personal, atau ajakan untuk membuka posisi tertentu. Pasar bisa bergerak sangat berbeda dari skenario yang dibahas. Selalu lakukan riset dan pertimbangan risiko sendiri.
+    </div>
+
+    <div class="ad-slot">
+      <script>
+        atOptions = {
+          'key' : '95130429aa13b28790da6b9e46158bfc',
+          'format' : 'iframe',
+          'height' : 250,
+          'width' : 300,
+          'params' : {}
+        };
+      </script>
+      <script src="https://www.highperformanceformat.com/95130429aa13b28790da6b9e46158bfc/invoke.js"></script>
+    </div>
+
+    <div class="poster-container">
+
+<div class="bw-wrap">
+
+  <div class="bw-metar" aria-label="Ringkasan pengamatan">
+    <span>XAUUSD <b>3.757</b></span>
+    <span>DXY <b>105,0</b></span>
+    <span>US10Y <b>5,07</b></span>
+    <span>US02Y <b>4,856</b></span>
+    <span>WTI <b>84,95</b></span>
+    <span>OBS <b>3 DES 22:45 WIB</b></span>
+  </div>
+
+  <div class="bw-mast">
+    <svg class="bw-iso" viewBox="0 0 980 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="#21465c" stroke-width="1.2">
+        <path d="M-20 300 C 160 250, 260 330, 430 270 S 700 200, 1000 250"/>
+        <path d="M-20 260 C 170 210, 270 290, 440 232 S 710 160, 1000 212"/>
+        <path d="M-20 220 C 180 170, 280 250, 450 194 S 720 120, 1000 174"/>
+        <path d="M-20 180 C 190 130, 290 210, 460 156 S 730 80, 1000 136"/>
+        <path d="M-20 140 C 200 92, 300 170, 470 118 S 740 40, 1000 98"/>
+      </g>
+      <g fill="none" stroke="#f3b640" stroke-width="2" opacity=".75">
+        <path d="M540 340 C 620 250, 700 210, 820 190 S 960 190, 1000 206" stroke-dasharray="1 0"/>
+      </g>
+      <g fill="#f3b640" opacity=".75">
+        <path d="M600 292 l14 -14 l8 18 z"/>
+        <path d="M672 236 l14 -14 l8 18 z"/>
+        <path d="M758 204 l14 -14 l8 18 z"/>
+        <path d="M850 190 l14 -14 l8 18 z"/>
+      </g>
+    </svg>
+    <div class="bw-tag">Non-Farm Payrolls · November</div>
+    <h1>Buletin cuaca <em>payroll</em></h1>
+    <p class="bw-sub">JUMAT 4 DES 2026 · RILIS 20:30 WIB · XAUUSD · DISUSUN KAMIS 3 DES ±22:45 WIB</p>
+    <p class="bw-lede">Data ekonomi AS kompak panas dan sistem membaca arah <strong>turun</strong> untuk emas. Tetapi harga emas justru naik $351 dari titik terendah 25 Nov, sementara dolar dan yield ikut naik. Dua sinyal ini berlawanan, jadi angka di bawah dibaca sebagai peluang, bukan keyakinan.</p>
+    <div class="bw-timeline">
+      <div><div class="bw-t">20:30</div><div class="bw-d">Rilis NFP, UR, AHE · acuan = open M15</div></div>
+      <div><div class="bw-t">20:45</div><div class="bw-d">Close M15 pertama · klaim reaksi-awal</div></div>
+      <div><div class="bw-t">22:00</div><div class="bw-d">Michigan prelim (fc 53,0, prev 51,0)</div></div>
+      <div><div class="bw-t">00:30</div><div class="bw-d">Sabtu 5 Des · titik 4 jam, verdict resmi</div></div>
+    </div>
+  </div>
+
+  <section aria-labelledby="h-forecast">
+    <div class="bw-sec-head"><h2 id="h-forecast">Prakiraan titik 4 jam</h2><span class="bw-tag">terkunci sebelum rilis</span></div>
+    <div class="bw-forecast">
+      <div class="bw-big">
+        <div class="bw-cap">Peluang emas lebih rendah di 00:30 WIB</div>
+        <div class="bw-pct bw-mono">67,2<small>%</small></div>
+        <div class="bw-split" role="img" aria-label="67,2 persen Bearish, 32,8 persen Bullish"><i class="bw-a"></i><i class="bw-b"></i></div>
+        <div class="bw-split-lab"><span><b>67,2%</b> Bearish</span><span>Bullish <b>32,8%</b></span></div>
+      </div>
+      <div class="bw-warn">
+        <h3>Bukan prakiraan yang yakin</h3>
+        <p>Angka ini hasil kalibrasi tujuh pilar dengan diskon 65% untuk kluster Fed + Yield + DXY yang searah. Mentah 78,95% Bearish, terkalibrasi 67,2%.</p>
+        <p>Dua rilis terakhir, NFP 6 Nov dan CPI 10 Nov, menunjukkan data panas belum tentu menurunkan harga. NFP 6 Nov meleset hanya $0,80.</p>
+        <div class="bw-conf"><span class="bw-n">4/10</span><span class="bw-l">Confidence (penilaian kualitatif saya). Dua arah tetap mungkin.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-scen">
+    <div class="bw-sec-head"><h2 id="h-scen">Sebaran hasil NFP</h2><span class="bw-tag">forecast 90K · previous 165K</span></div>
+    <div class="bw-bins">
+      <div class="bw-bin bw-up"><div class="bw-p">18%</div><div class="bw-bar" style="height:108px"></div><div class="bw-rng">≤10K</div><div class="bw-nm">Dingin besar</div><div class="bw-mv">+$50 s/d +$100</div></div>
+      <div class="bw-bin bw-up"><div class="bw-p">17%</div><div class="bw-bar" style="height:102px"></div><div class="bw-rng">11–59K</div><div class="bw-nm">Dingin sedang</div><div class="bw-mv">+$30 s/d +$70</div></div>
+      <div class="bw-bin bw-fl"><div class="bw-p">20%</div><div class="bw-bar" style="height:120px"></div><div class="bw-rng">60–129K</div><div class="bw-nm">In-line (fc 90K)</div><div class="bw-mv">±$40 arah UR/AHE</div></div>
+      <div class="bw-bin bw-dn"><div class="bw-p">17%</div><div class="bw-bar" style="height:102px"></div><div class="bw-rng">130–169K</div><div class="bw-nm">Panas sedang</div><div class="bw-mv">−$30 s/d −$70</div></div>
+      <div class="bw-bin bw-dn"><div class="bw-p">28%</div><div class="bw-bar" style="height:168px"></div><div class="bw-rng">≥170K</div><div class="bw-nm">Panas besar</div><div class="bw-mv">−$50 s/d −$100</div></div>
+    </div>
+    <div class="bw-axis">
+      <span>Panas <b>45%</b></span><span>In-line <b>20%</b></span><span>Dingin <b>35%</b></span>
+      <span>Sebaran NFP 2026: simpangan baku <b>±98K</b>, tidak ada print dalam ±40K dari forecast</span>
+    </div>
+    <p class="bw-note" style="margin-top:10px">Probabilitas dihaluskan dari sebaran 2026 tanpa tilt skenario. Besaran gerak adalah preseden kecil, bukan model: NFP 6 Nov yang panas besar hanya menghasilkan +$0,80 di titik 4 jam.</p>
+  </section>
+
+  <section aria-labelledby="h-claims">
+    <div class="bw-sec-head"><h2 id="h-claims">Klaim reaksi-awal</h2><span class="bw-tag">menit 0–15 · dikunci sebelum rilis</span></div>
+    <div class="bw-claims">
+      <div class="bw-claim">
+        <h3>Pemicu: NFP headline vs 90K</h3>
+        <ul>
+          <li><b class="bw-dn-t">≥130K</b><span>emas turun</span></li>
+          <li><b class="bw-fl-t">60–129K</b><span>tanpa klaim</span></li>
+          <li><b class="bw-up-t">≤59K</b><span>emas naik</span></li>
+        </ul>
+        <p>Besaran close M15 pertama ±$15–50 terhadap open 20:30 WIB. Kisaran tidak dilebarkan.</p>
+      </div>
+      <div class="bw-claim">
+        <h3>Pengubah (bukan pemicu)</h3>
+        <ul>
+          <li><b class="bw-dn-t">Hawkish</b><span>UR ≤4,0% atau AHE ≥0,4% m/m / ≥3,2% y/y</span></li>
+          <li><b class="bw-up-t">Dovish</b><span>UR ≥4,3% atau AHE ≤0,2% m/m / ≤2,8% y/y</span></li>
+        </ul>
+        <p>Forecast: UR 4,1% · AHE 0,3% m/m, 3,0% y/y · private NFP 86K.</p>
+      </div>
+      <div class="bw-claim">
+        <h3>Verdict resmi</h3>
+        <ul>
+          <li><b>Kriteria</b><span>arah net di 00:30 WIB</span></li>
+          <li><b>Acuan</b><span>open M15 20:30 WIB</span></li>
+          <li><b>Hasil lain</b><span>hanya informasi</span></li>
+        </ul>
+        <p>Kriteria dikunci sebelum rilis. Hasil tipis tidak akan dibaca ulang.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-stations">
+    <div class="bw-sec-head"><h2 id="h-stations">Enam belas stasiun pengamat</h2><span class="bw-tag">P / F / A · terverifikasi 3 Des</span></div>
+    <div class="bw-stations">
+      <div class="bw-st"><span class="bw-k">01</span><span class="bw-n">FOMC 28 Okt</span><span class="bw-chip bw-b">Bearish</span><span class="bw-v">Hold 3,75–4,00 (10-2) · hike Des ±91–99%</span></div>
+      <div class="bw-st"><span class="bw-k">02</span><span class="bw-n">CPI Okt</span><span class="bw-chip bw-b">Bearish</span><span class="bw-v">MoM 0,6 / 0,3 / <b>0,4</b></span></div>
+      <div class="bw-st"><span class="bw-k">03</span><span class="bw-n">Core CPI Okt</span><span class="bw-chip bw-b">Bearish</span><span class="bw-v">MoM 0,3 / 0,2 / <b>0,3</b></span></div>
+      <div class="bw-st"><span class="bw-k">04</span><span class="bw-n">PCE Okt</span><span class="bw-chip bw-b">Bearish</span><span class="bw-v">YoY 3,7 / 3,8 / <b>3,8</b> · MoM 0,3</span></div>
+      <div class="bw-st"><span class="bw-k">05</span><span class="bw-n">Core PCE Okt</span><span class="bw-chip bw-b">Bearish</span><span class="bw-v">YoY 3,1 / 3,2 / <b>3,3</b> · MoM 0,3</span></div>
+      <div class="bw-st"><span class="bw-k">06</span><span class="bw-n">NFP Okt</span><span class="bw-chip bw-b">Bearish</span><span class="bw-v">29K / 65K / <b>165K</b> · UR 4,1 · AHE 0,4</span></div>
+      <div class="bw-st"><span class="bw-k">07</span><span class="bw-n">ADP Nov</span><span class="bw-chip bw-n">Netral</span><span class="bw-v">67K (rev. dari 86K) / 80K / <b>76K</b></span></div>
+      <div class="bw-st"><span class="bw-k">08</span><span class="bw-n">JOLTS Okt</span><span class="bw-chip bw-b">Bearish</span><span class="bw-v">7,525M / 7,45M / <b>7,739M</b></span></div>
+      <div class="bw-st"><span class="bw-k">09</span><span class="bw-n">ISM Mfg Nov</span><span class="bw-chip bw-m">Campuran</span><span class="bw-v">55,5 / 55,0 / <b>55,4</b> · employment 52,4 / 52,5 / <b>54,2</b></span></div>
+      <div class="bw-st"><span class="bw-k">10</span><span class="bw-n">ISM Services Nov</span><span class="bw-chip bw-m">Campuran</span><span class="bw-v">54,5 / 54,5 / <b>55,8</b> · employment <b>48,9</b> · prices 68,5</span></div>
+      <div class="bw-st"><span class="bw-k">11</span><span class="bw-n">Initial Claims</span><span class="bw-chip bw-b">Bearish</span><span class="bw-v">Pekan 28 Nov: 191K / 195K / <b>181K</b></span></div>
+      <div class="bw-st"><span class="bw-k">12</span><span class="bw-n">PPI Okt</span><span class="bw-chip bw-m">Campuran</span><span class="bw-v">MoM 1,4 (rev) / 0,4 / <b>0,3</b> · YoY 6,5%</span></div>
+      <div class="bw-st"><span class="bw-k">13</span><span class="bw-n">Retail Sales Okt</span><span class="bw-chip bw-m">Campuran</span><span class="bw-v">0,8 / 0,1–0,2 / <b>0,2</b> · control 0,6</span></div>
+      <div class="bw-st"><span class="bw-k">14</span><span class="bw-n">GDP Q3 (est. 2)</span><span class="bw-chip bw-b">Bearish</span><span class="bw-v">3,4 / 3,5 / <b>4,3</b></span></div>
+      <div class="bw-st"><span class="bw-k">15</span><span class="bw-n">Treasury Yield</span><span class="bw-chip bw-b">Bearish</span><span class="bw-v">10Y 4,920 → <b>5,072</b> · 2Y 4,673 → <b>4,856</b></span></div>
+      <div class="bw-st"><span class="bw-k">16</span><span class="bw-n">DXY</span><span class="bw-chip bw-b">Bearish</span><span class="bw-v">103,877 → <b>±105,0</b> · tertinggi 21 bulan</span></div>
+    </div>
+    <div class="bw-tally">
+      <span><b class="bw-dn-t">11</b>bearish</span><span><b class="bw-fl-t">5</b>campuran / netral</span><span><b class="bw-up-t">0</b>bullish</span>
+    </div>
+    <p class="bw-extra"><b>Tambahan:</b> Challenger Nov 75.321 (+71%) · Chicago PMI 57,4 vs 55,1 · Factory Orders 1,0 vs 0,4 · Personal Income 0,7 vs 0,4. Proksi swasta tenaga kerja (ADP, klaim, Challenger, ISM employment) dihitung satu sinyal, JOLTS terpisah.</p>
+  </section>
+
+  <section aria-labelledby="h-engine">
+    <div class="bw-sec-head"><h2 id="h-engine">Peta tekanan: tujuh pilar</h2><span class="bw-tag">skor = % bullish untuk emas · garis tengah = 50</span></div>
+    <div class="bw-engine">
+      <div class="bw-pillar"><div class="bw-nm">Kebijakan Fed<small>bobot 20%</small></div><div class="bw-track"><i class="bw-low" style="left:10%;width:40%"></i></div><div class="bw-sc">10</div></div>
+      <div class="bw-pillar"><div class="bw-nm">Inflasi<small>bobot 20%</small></div><div class="bw-track"><i class="bw-low" style="left:31%;width:19%"></i></div><div class="bw-sc">31</div></div>
+      <div class="bw-pillar"><div class="bw-nm">Tenaga Kerja<small>bobot 15%</small></div><div class="bw-track"><i class="bw-low" style="left:28%;width:22%"></i></div><div class="bw-sc">28</div></div>
+      <div class="bw-pillar"><div class="bw-nm">Pertumbuhan &amp; Konsumsi<small>bobot 15%</small></div><div class="bw-track"><i class="bw-low" style="left:20%;width:30%"></i></div><div class="bw-sc">20</div></div>
+      <div class="bw-pillar"><div class="bw-nm">Treasury Yield<small>bobot 15%</small></div><div class="bw-track"><i class="bw-low" style="left:14%;width:36%"></i></div><div class="bw-sc">14</div></div>
+      <div class="bw-pillar"><div class="bw-nm">DXY<small>bobot 10%</small></div><div class="bw-track"><i class="bw-low" style="left:3%;width:47%"></i></div><div class="bw-sc">3</div></div>
+      <div class="bw-pillar"><div class="bw-nm">Struktur Teknikal<small>bobot 5%</small></div><div class="bw-track"><i class="bw-high" style="left:50%;width:15%"></i></div><div class="bw-sc">65</div></div>
+    </div>
+    <div class="bw-engine-sum">
+      <div class="bw-es"><div class="bw-l">Total mentah</div><div class="bw-x bw-mono">21,05<span style="font-size:.5em">% Bull</span></div><div class="bw-y">78,95% Bearish</div></div>
+      <div class="bw-es"><div class="bw-l">Kluster Fed + Yield + DXY</div><div class="bw-x bw-mono">diskon 65%</div><div class="bw-y">searah, tanpa divergensi (rentang 60–70%)</div></div>
+      <div class="bw-es"><div class="bw-l">Terkalibrasi</div><div class="bw-x bw-mono" style="color:var(--p-gold)">32,8<span style="font-size:.5em">% Bull</span></div><div class="bw-y">67,2% Bearish · rentang 31,9–33,7</div></div>
+    </div>
+    <p class="bw-note" style="margin-top:12px">Tenaga Kerja dinaikkan dari 16 ke 28 setelah ADP 76K di bawah 80K (Oktober direvisi turun ke 67K), ISM Services employment 48,9, dan Challenger 75.321 diverifikasi. Struktur teknikal 65 adalah satu-satunya pilar bullish dan berbobot hanya 5%.</p>
+  </section>
+
+  <section aria-labelledby="h-lp">
+    <div class="bw-sec-head"><h2 id="h-lp">Level dan rencana</h2><span class="bw-tag">catatan riset, bukan rekomendasi</span></div>
+    <div class="bw-lp">
+      <div class="bw-ladder" aria-label="Tangga level harga XAUUSD">
+        <div class="bw-rung bw-res"><b>3.923,13</b><span>target BUY 3</span></div>
+        <div class="bw-rung bw-res"><b>3.890,94</b><span>target BUY 2</span></div>
+        <div class="bw-rung bw-res"><b>3.857,49</b><span>target BUY 1</span></div>
+        <div class="bw-rung bw-res"><b>3.778,02</b><span>high D1 3 Des · buy-side</span></div>
+        <div class="bw-rung bw-now"><b>3.757</b><span>harga 22:45 WIB</span></div>
+        <div class="bw-rung bw-sup"><b>3.754,95</b><span>support</span></div>
+        <div class="bw-rung bw-sup"><b>3.735,49</b><span>dasar range 20–22</span></div>
+        <div class="bw-rung bw-sup"><b>3.720,52</b><span>low H4 · sell-side</span></div>
+        <div class="bw-rung bw-sup"><b>3.690,48</b><span>support</span></div>
+        <div class="bw-rung bw-sup"><b>3.637,83</b><span>low D1 3 Des · sell-side</span></div>
+      </div>
+      <div class="bw-plans">
+        <div class="bw-plan bw-s">
+          <h3>SELL fade <span>M15</span></h3>
+          <p>Sapuan di atas <span class="bw-mono">3.778,02</span> lalu close M15 &lt; <span class="bw-mono">3.765</span>. SL <span class="bw-mono">3.795</span>.</p>
+          <p class="bw-m">TP <span class="bw-mono">3.735</span> / <span class="bw-mono">3.720,52</span> / <span class="bw-mono">3.690</span></p>
+        </div>
+        <div class="bw-plan bw-s">
+          <h3>SELL breakdown <span>H1</span></h3>
+          <p>Body close H1 &lt; <span class="bw-mono">3.720,52</span> lalu retest. SL <span class="bw-mono">3.742</span>.</p>
+          <p class="bw-m">TP <span class="bw-mono">3.690</span> / <span class="bw-mono">3.645</span> / <span class="bw-mono">3.608,59</span></p>
+        </div>
+        <div class="bw-plan bw-bu">
+          <h3>BUY lanjutan <span>H1</span></h3>
+          <p>Body close H1 &gt; <span class="bw-mono">3.778,02</span> lalu retest bertahan. SL <span class="bw-mono">3.752</span>.</p>
+          <p class="bw-m">TP <span class="bw-mono">3.857,49</span> / <span class="bw-mono">3.890,94</span> / <span class="bw-mono">3.923,13</span></p>
+        </div>
+      </div>
+    </div>
+    <p class="bw-note" style="margin-top:14px"><strong>Aturan main:</strong> tunggu close M15 pertama dan kedua, jangan masuk di spike. Setup Quality ≈26/50, di bawah ambang 35, tanpa posisi pra-rilis. Batal: body close H1 &lt; 3.735 menggugurkan BUY, body close H1 &gt; 3.795 menggugurkan SELL fade, UR ≥4,3% bersama NFP ≤59K menggugurkan bias bearish. Breakeven di +1R.</p>
+  </section>
+
+  <section aria-labelledby="h-unv">
+    <div class="bw-sec-head"><h2 id="h-unv">Belum terverifikasi</h2></div>
+    <div class="bw-unv">
+      <ol>
+        <li>Odds hike Desember dan Januari dari CME FedWatch langsung. Angka sekunder: Desember 91,2% (2 Des) sampai 99,8%, Januari kumulatif 50bp 67,5%.</li>
+        <li>Pemicu pasti impuls H1 16:00–17:00 WIB pada 3 Des (+$47 dan +$36).</li>
+        <li>Body close D1 3 Des belum final saat analisa (candle ditutup ±05:00 WIB).</li>
+        <li>Sebaran NFP 2026 berbeda antara database (nilai awal) dan TradingView (nilai revisi).</li>
+        <li>Isi Beige Book dan pembicara Fed tidak diperiksa (masa blackout).</li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="bw-foot">
+    <p class="bw-nfa">Bukan nasihat keuangan (NFA). Ini catatan riset dan pembelajaran pribadi, bukan ajakan membeli atau menjual. Probabilitas di atas adalah penilaian sistem yang bisa salah, dan hasil trading tidak dijamin.</p>
+    <p>Sumber: kalender ekonomi dan kuotasi TradingView (VANTAGE:XAUUSD), <a href="https://www.kiplinger.com/investing/economy/jobs-report-november-2026-what-to-expect">Kiplinger</a>, <a href="https://www.morningstar.com/economy/november-jobs-report-expected-show-slower-steady-hiring">Morningstar</a>, <a href="https://www.tmgm.com/en-eu/analysis/market-news/article/united-states-payrolls-seen-rising-by-130k-in-november-societe-generale-202612031519">SocGen via TMGM</a>, <a href="http://www.kitco.com/news/article/2026-12-03/gold-surges-above-3750-silver-rallies-us-jobless-claims-fall-kitco-am">Kitco 3 Des</a>, <a href="https://kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed">Kitco 2 Des</a>, <a href="https://www.bls.gov/opub/ted/2026/producer-price-index-up-6-5-percent-for-the-year-ended-october-2026.htm">BLS PPI</a>. Entry database: NFP-2026-12-04 (PENDING).</p>
+  </div>
+</div>
+
+    </div>
+
+    <div class="ad-slot">
+      <script async="async" data-cfasync="false" src="https://pl30756138.effectivecpmnetwork.com/4a3f1dc3807941e53dfe4463a21a0e4e/invoke.js"></script>
+      <div id="container-4a3f1dc3807941e53dfe4463a21a0e4e"></div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a href="../about.html">Tentang</a>
+      <a href="../contact.html">Kontak</a>
+      <a href="../privacy.html">Kebijakan Privasi</a>
+      <a href="https://www.effectivecpmnetwork.com/setnp40u3t?key=fe8199ed8dd693be00f1924c13a1b7ec" target="_blank" rel="noopener sponsored">Rekomendasi</a>
+    </div>
+    <div>&copy; 2026 EdukasiTrader.</div>
+  </div>
+</footer>
+
+</body>
+</html>
